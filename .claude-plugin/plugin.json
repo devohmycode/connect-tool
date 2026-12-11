@@ -1,0 +1,21 @@
+{
+  "name": "connect-tool",
+  "version": "0.1.0",
+  "description": "Connect your tools to Claude through their REST API or official CLI, without an MCP server: one command per task, keys kept on your machine, small answers. Turns the tools of an MCP server into API commands. Works on Windows, macOS and Linux.",
+  "author": {
+    "name": "DevOhMyCode",
+    "url": "https://github.com/devohmycode"
+  },
+  "homepage": "https://github.com/devohmycode/connect-tool",
+  "repository": "https://github.com/devohmycode/connect-tool",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "api",
+    "openapi",
+    "cli",
+    "mcp",
+    "connector",
+    "tools"
+  ]
+}

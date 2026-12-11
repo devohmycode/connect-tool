@@ -1,0 +1,33 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "connect-tool",
+  "owner": {
+    "name": "DevOhMyCode",
+    "url": "https://github.com/devohmycode"
+  },
+  "metadata": {
+    "description": "connect-tool: connect your tools to Claude through their REST API or official CLI, without an MCP server."
+  },
+  "plugins": [
+    {
+      "name": "connect-tool",
+      "source": "./",
+      "description": "Connect your tools to Claude through their REST API or official CLI, without an MCP server, and turn the tools of an MCP server into API commands. Works on Windows, macOS and Linux.",
+      "version": "0.1.0",
+      "author": {
+        "name": "DevOhMyCode"
+      },
+      "homepage": "https://github.com/devohmycode/connect-tool",
+      "repository": "https://github.com/devohmycode/connect-tool",
+      "license": "MIT",
+      "keywords": [
+        "skills",
+        "api",
+        "openapi",
+        "cli",
+        "mcp",
+        "connector"
+      ]
+    }
+  ]
+}
